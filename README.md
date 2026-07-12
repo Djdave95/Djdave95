@@ -1,47 +1,49 @@
-# IT-Labs: Identity & Access Management Portfolio
+# Hi, I'm Jose Pesantez 👋
 
-Hands-on labs demonstrating hybrid identity skills — on-premises Active Directory administration and cloud identity with Microsoft Entra ID — built and documented the way I'd document them on the job.
+**Cybersecurity & Cloud IAM Analyst | Azure | Active Directory | Identity & Access Management**
+M.S. Cybersecurity – Fordham University | New York, NY
 
-**Author:** Jose Pesantez · M.S. Cybersecurity, Fordham University
-**Focus:** Identity & Access Management · Microsoft Entra ID · Active Directory
-
----
-
-## ☁️ Section 1: Identity & Access Management — Cloud (Microsoft Entra ID)
-
-Labs built in a free Microsoft Entra ID tenant, covering the core responsibilities of a cloud IAM analyst.
-
-| # | Lab | Status | Skills |
-|---|---|---|---|
-| 1 | [Entra ID Tenant Setup & User Lifecycle](./cloud-iam-labs/01-entra-tenant-setup) | 🚧 In progress | Tenant config · users & groups · joiner/mover/leaver |
-| 2 | [MFA & Security Defaults](./cloud-iam-labs/02-mfa-security-defaults) | 📋 Planned | MFA enforcement · authentication methods |
-| 3 | [Conditional Access Policies](./cloud-iam-labs/03-conditional-access) | 📋 Planned | CA policy design · blocking legacy auth · report-only mode |
-| 4 | [SSO App Registration](./cloud-iam-labs/04-sso-app-registration) | 📋 Planned | Enterprise apps · SSO · app assignment |
+I build hands-on identity and access management labs that mirror real enterprise environments — Microsoft Entra ID, Active Directory, Group Policy, RBAC, and access control — and document every step the way I'd document it on the job.
 
 ---
 
-## 🖥️ Section 2: Windows Administration & Endpoint Labs (On-Prem AD)
+## 🔐 Featured Work: IT-Labs Portfolio
 
-Foundation labs in a virtualized Windows Server environment — the on-premises half of hybrid identity.
+**[IT-Labs →](https://github.com/Djdave95/IT-Labs)** — a hybrid identity portfolio in two parts:
 
-| # | Lab | Skills |
-|---|---|---|
-| 1 | [Active Directory Domain Setup](./windows-admin-labs/01-ad-domain-setup) | AD DS · DNS · OU design |
-| 2 | [Windows 11 Domain Client](./windows-admin-labs/02-win11-domain-client) | Domain join · user provisioning |
-| 3 | [Group Policy Management](./windows-admin-labs/03-group-policy) | Security baselines · GPO troubleshooting |
-| 4 | [IAM / RBAC / NTFS Permissions](./windows-admin-labs/04-rbac-ntfs-permissions) | Least privilege · RBAC · effective access |
+**☁️ Cloud IAM (Microsoft Entra ID)** — in progress
+Tenant setup & user lifecycle · MFA & Security Defaults · Conditional Access · SSO app registration
+
+**🖥️ Windows Administration (On-Prem AD)** — complete
+| Lab | What it demonstrates |
+|---|---|
+| **Active Directory Domain Setup** | Windows Server domain controller deployment, DNS, OU design |
+| **Windows 11 Domain Client** | Domain join, user provisioning, endpoint management |
+| **Group Policy Management** | Security baselines, password policy, GPO troubleshooting |
+| **IAM / RBAC / NTFS Permissions** | Least privilege, role-based access, effective permissions |
+
+Each lab includes objectives, step-by-step configuration with screenshots, verification tests, and what broke along the way (and how I fixed it).
 
 ---
 
-## 🧪 Lab Environments
+## 🎯 Focus Areas
 
-- **Cloud:** Microsoft Entra ID free tenant (+ Entra ID P2 30-day trial for Conditional Access)
-- **On-prem:** VMware Workstation · DC01 (Windows Server domain controller) · WIN11-CLIENT (Windows 11 Pro) · host-only lab network
+- **Identity & Access Management:** Microsoft Entra ID, Active Directory, RBAC, identity lifecycle
+- **Cloud identity:** Conditional Access, MFA, SSO
+- **Security fundamentals:** Vulnerability assessment (Nmap, OpenVAS, Wireshark), NIST CSF
 
-## 🗺️ Why this portfolio
+## 📚 Currently
 
-Junior IAM roles live in both worlds: legacy Active Directory and cloud Entra ID. These labs cover the daily work — provisioning identities, enforcing authentication policy, controlling access with least privilege — across both. Every lab includes objectives, step-by-step configuration with screenshots, verification tests, and a "what broke / what I learned" section.
+- Studying for **AZ-900** (Microsoft Learn), with **SC-300 (Identity & Access Administrator)** as the next target
+- Building out the cloud IAM section of my labs portfolio
 
-## 📬 Contact
+## 💼 Background
 
-[LinkedIn](https://www.linkedin.com/in/jdp95) · j.d.pesantez09@gmail.com
+M.S. in Cybersecurity from Fordham (capstone: secure network architecture, IDS/IPS, incident response simulation). Professional experience at Delta Air Lines and NYC Dept. of Consumer & Worker Protection — investigations, documentation, compliance, and staying calm under pressure.
+
+🌐 Bilingual: English / Spanish
+
+## 📫 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/jdp95)
+- j.d.pesantez09@gmail.com
