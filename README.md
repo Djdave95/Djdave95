@@ -1,57 +1,47 @@
-# 👋 Hi, I'm Jose Pesantez
+# IT-Labs: Identity & Access Management Portfolio
 
-🎯 Aspiring Cybersecurity / Cloud IAM Professional  
-📍 New York, NY  
-🎓 M.S. Cybersecurity – Fordham University  
-💼 Delta Air Lines Ramp Agent | IT & Security Career Transition  
+Hands-on labs demonstrating hybrid identity skills — on-premises Active Directory administration and cloud identity with Microsoft Entra ID — built and documented the way I'd document them on the job.
 
----
-
-## 🔐 About Me
-
-I’m a cybersecurity graduate actively building hands-on labs focused on:
-- Cloud Security (Microsoft Azure)
-- Identity & Access Management (IAM)
-- Active Directory
-- Group Policy
-- Security Hardening
-- Documentation & Evidence-Based Labs
-
-My goal is to transition into a Junior Cybersecurity, Cloud, or IAM role where I can apply real-world technical skills and continue growing.
+**Author:** Jose Pesantez · M.S. Cybersecurity, Fordham University
+**Focus:** Identity & Access Management · Microsoft Entra ID · Active Directory
 
 ---
 
-## 🧪 Hands-On Labs & Projects
+## ☁️ Section 1: Identity & Access Management — Cloud (Microsoft Entra ID)
 
-🚀 **IT-Labs Repository**
-- Windows Server & Active Directory Setup
-- Group Policy Management
-- User & Permission Hardening
-- Screenshots and documentation for every lab
-- Real-world troubleshooting scenarios
+Labs built in a free Microsoft Entra ID tenant, covering the core responsibilities of a cloud IAM analyst.
 
-More labs coming weekly as I expand into Azure IAM and security automation.
-
----
-
-## 🛠️ Technical Skills
-
-- Windows Server, Active Directory
-- Group Policy Management
-- Azure Fundamentals (in progress)
-- Virtual Machines (VMware / VirtualBox)
-- Networking Fundamentals
-- Security Hardening
-- Documentation & Troubleshooting
-- GitHub Portfolio Management
+| # | Lab | Status | Skills |
+|---|---|---|---|
+| 1 | [Entra ID Tenant Setup & User Lifecycle](./cloud-iam-labs/01-entra-tenant-setup) | 🚧 In progress | Tenant config · users & groups · joiner/mover/leaver |
+| 2 | [MFA & Security Defaults](./cloud-iam-labs/02-mfa-security-defaults) | 📋 Planned | MFA enforcement · authentication methods |
+| 3 | [Conditional Access Policies](./cloud-iam-labs/03-conditional-access) | 📋 Planned | CA policy design · blocking legacy auth · report-only mode |
+| 4 | [SSO App Registration](./cloud-iam-labs/04-sso-app-registration) | 📋 Planned | Enterprise apps · SSO · app assignment |
 
 ---
 
-## 🔗 Connect With Me
+## 🖥️ Section 2: Windows Administration & Endpoint Labs (On-Prem AD)
 
-💼 LinkedIn: https://www.linkedin.com/in/jdp95  
-💻 GitHub: https://github.com/Djdave95  
+Foundation labs in a virtualized Windows Server environment — the on-premises half of hybrid identity.
+
+| # | Lab | Skills |
+|---|---|---|
+| 1 | [Active Directory Domain Setup](./windows-admin-labs/01-ad-domain-setup) | AD DS · DNS · OU design |
+| 2 | [Windows 11 Domain Client](./windows-admin-labs/02-win11-domain-client) | Domain join · user provisioning |
+| 3 | [Group Policy Management](./windows-admin-labs/03-group-policy) | Security baselines · GPO troubleshooting |
+| 4 | [IAM / RBAC / NTFS Permissions](./windows-admin-labs/04-rbac-ntfs-permissions) | Least privilege · RBAC · effective access |
 
 ---
 
-⭐ Always learning. Always building. Always improving.
+## 🧪 Lab Environments
+
+- **Cloud:** Microsoft Entra ID free tenant (+ Entra ID P2 30-day trial for Conditional Access)
+- **On-prem:** VMware Workstation · DC01 (Windows Server domain controller) · WIN11-CLIENT (Windows 11 Pro) · host-only lab network
+
+## 🗺️ Why this portfolio
+
+Junior IAM roles live in both worlds: legacy Active Directory and cloud Entra ID. These labs cover the daily work — provisioning identities, enforcing authentication policy, controlling access with least privilege — across both. Every lab includes objectives, step-by-step configuration with screenshots, verification tests, and a "what broke / what I learned" section.
+
+## 📬 Contact
+
+[LinkedIn](https://www.linkedin.com/in/jdp95) · j.d.pesantez09@gmail.com
